@@ -1,6 +1,14 @@
 # Task 2: Add New Metrics Endpoint (Intermediate)
 # Add this code to endpoints/metrics.py
 
+# Import necessary libraries
+from flask import Blueprint, jsonify
+import pandas as pd
+import os
+
+bp = Blueprint('metrics', __name__)
+
+
 @bp.route('/api/metrics/summary')
 def get_metrics_summary():
     """
@@ -43,3 +51,6 @@ def get_personal_metrics():
     """
     # Your implementation here
     pass
+
+
+# TODO: Move this file to endpoints/metrics_summary.py when done

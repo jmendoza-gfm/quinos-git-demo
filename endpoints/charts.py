@@ -46,7 +46,7 @@ def chart_page():
     
     source = ColumnDataSource(df)
     p.line('datetime', 'value', source=source, line_width=2, color='blue')
-    p.circle('datetime', 'value', source=source, size=5, color='blue', alpha=0.6)
+    p.scatter('datetime', 'value', source=source, size=5, color='blue', alpha=0.6)
     
     # Generate components for embedding
     script, div = components(p)

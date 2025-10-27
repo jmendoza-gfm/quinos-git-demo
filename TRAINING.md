@@ -20,27 +20,32 @@ cd quinos-git-demo
 ```
 
 ### 2. Set Up Your Environment (unless you've run `setup_user_env.sh`)
-```bash
-# Create virtual environment
-python -m venv venv
-source venv/bin/activate
+- Use the automated script:
+    ```bash
+    ./setup_user_env.sh
+    ```
+- Or manually set up:
+    ```bash
+    # Create virtual environment
+    python -m venv venv
+    source venv/bin/activate    # activate it
 
-# Install dependencies
-pip install -r requirements.txt
+    # Install dependencies
+    pip install -r requirements.txt
 
-# Generate sample data
-python generate_data.py
+    # Generate sample data
+    python generate_data.py
 
-# Test the app
-python app.py
-# Visit http://127.0.0.1:5000
-```
+    # Test the app
+    python app.py
+    # Visit http://localhost:5000
+    ```
 
-### 3. Create Your Feature Branch (unless you've run `setup_user_env.sh`)
+### 3. Create Your Feature Branch
 ```bash
 # Create and switch to your feature branch
 git checkout -b feature/your-name-improvements
-# Example: git checkout -b feature/john-dashboard-improvements
+# Example: git checkout -b feature/joaquin-mendoza-improvements
 ```
 
 ## Training Tasks
@@ -50,70 +55,79 @@ git checkout -b feature/your-name-improvements
 - Update `endpoints/[your_first_name].py` with your first name
     ```python
     @bp.route('/your_first_name')
+
     # updated
     @bp.route('/quino')
     ```
 - Update `templates/base.html` with your first name
     ```python
     <a href="/your_first_name">[your_first_name]</a>
+
     # updated
     <a href="/quino">quino</a>
     ```
 
 ### Task 1: Personalize the Dashboard (Beginner)
-**File to edit:** `templates/task1_beginner_homepage_template.html`
-- Add your name to the dashboard title
-- Add a personal message or quote
-- Commit your changes with a descriptive message
+- Copy the template file and rename it using your name:
+    ```bash
+    cp templates/task1_beginner_homepage_template.html templates/<yourname>_homepage.html
 
-```bash
-git add templates/task1_beginner_homepage_template.html
-git commit -m "Add personal touch to dashboard homepage"
-```
+    # Example:
+    cp templates/task1_beginner_homepage_template.html templates/joaquin_mendoza_homepage.html
+    ```
+- Edit the copied file `templates/<yourname>_homepage.html` to add personal touches:
+    - Add your name to the dashboard title
+    - Add a personal message or quote
+- Commit your changes with a descriptive message
+    ```bash
+    git add templates/<yourname>_homepage.html
+    git commit -m "Add personal touch to personal dashboard homepage"
+    ```
 
 ### Task 2: Add a New Metric Endpoint (Intermediate)
 **File to edit:** `task2_intermediate_metrics_code.py`
 - Add a new API endpoint `/api/metrics/summary` that returns basic stats
 - Include: count, average, min, max of the metrics data
-- Test your endpoint works
+- Move `task2_intermediate_metrics_code.py` to `endpoints/metrics_summary.py`
+    ```bash
+    mv task2_intermediate_metrics_code.py endpoints/metrics_summary.py
+    ```
 
-```bash
-git add task2_intermediate_metrics_code.py
-git commit -m "Add metrics summary endpoint with basic statistics"
-```
+- Test your endpoint works
+    ```bash
+    git add endpoints/metrics_summary.py
+    git commit -m "Add metrics summary endpoint with basic statistics"
+    ```
 
 ### Task 3: Customize Chart Styling (Intermediate)
 **File to edit:** `endpoints/charts.py`
 - Change the chart colors (line and circle colors)
 - Modify the chart title to include your name
 - Adjust chart dimensions if desired
-
-```bash
-git add endpoints/charts.py
-git commit -m "Customize chart appearance with personal styling"
-```
+    ```bash
+    git add endpoints/charts.py
+    git commit -m "Customize chart appearance with personal styling"
+    ```
 
 ### Task 4: Add New Sample Data (Advanced)
 **File to edit:** `generate_data.py`
 - Create a new function `generate_personal_data()` 
 - Add different metric patterns (seasonal, trending, random)
 - Generate data with your initials as the metric name
-
-```bash
-git add generate_data.py data/
-git commit -m "Add personalized data generation with custom patterns"
-```
+    ```bash
+    git add generate_data.py data/
+    git commit -m "Add personalized data generation with custom patterns"
+    ```
 
 ### Task 5: Add a Footer Component (Collaboration Practice)
 **File to edit:** `templates/base.html`
 - Add a footer with your name and training date
 - Style it with CSS
 - This task will create merge conflicts intentionally for learning
-
-```bash
-git add templates/base.html
-git commit -m "Add personal footer to base template"
-```
+    ```bash
+    git add templates/base.html
+    git commit -m "Add personal footer to base template"
+    ```
 
 ## Git Commands Reference
 ```bash
@@ -173,7 +187,7 @@ git branch
 ## Workshop Completion Checklist
 - [ ] Successfully cloned the repository
 - [ ] Created your personal feature branch
-- [ ] Completed at least 3 tasks with proper commits
+- [ ] Completed at least tasks 0-1 with proper commits
 - [ ] Pushed your branch to the remote repository
 - [ ] Can navigate the commit history
 - [ ] Understand the difference between working directory, staging, and repository

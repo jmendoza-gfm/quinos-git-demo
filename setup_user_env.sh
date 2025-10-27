@@ -30,30 +30,31 @@ echo "📊 Generating sample data..."
 python generate_data.py
 
 # Get user info for Git configuration
-echo ""
-echo "🔧 Let's configure Git with your information:"
-read -p "Enter your name: " user_name
-read -p "Enter your email: " user_email
+# NOTE: Commented out to allow participants to practice Git commands manually
+# echo ""
+# echo "🔧 Let's configure Git with your information:"
+# read -p "Enter your name: " user_name
+# read -p "Enter your email: " user_email
 
-git config user.name "$user_name"
-git config user.email "$user_email"
+# git config user.name "$user_name"
+# git config user.email "$user_email"
 
-# Create personal feature branch
-echo ""
-echo "🌿 Creating your personal feature branch..."
-# Convert name to lowercase and replace spaces with hyphens
-branch_name=$(echo "$user_name" | tr '[:upper:]' '[:lower:]' | tr ' ' '-')
-feature_branch="feature/${branch_name}-improvements"
+# # Create personal feature branch
+# echo ""
+# echo "🌿 Creating your personal feature branch..."
+# # Convert name to lowercase and replace spaces with hyphens
+# branch_name=$(echo "$user_name" | tr '[:upper:]' '[:lower:]' | tr ' ' '-')
+# feature_branch="feature/${branch_name}-improvements"
 
-git checkout -b "$feature_branch"
+# git checkout -b "$feature_branch"
 
 echo ""
 echo "✅ Setup complete! Here's what we've done:"
 echo "  • Created Python virtual environment"
 echo "  • Installed Flask, Bokeh, and other dependencies"
 echo "  • Generated sample CSV data"
-echo "  • Configured Git with your name and email"
-echo "  • Created your feature branch: $feature_branch"
+# echo "  • Configured Git with your name and email"
+# echo "  • Created your feature branch: $feature_branch"
 echo ""
 echo "🚀 You're ready to start! Try these commands:"
 echo "  python app.py                    # Start the Flask app"

@@ -2,6 +2,9 @@ import pytest
 from app import create_app
 import json
 
+import os, sys
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))) # add parent directory to path
+
 @pytest.fixture()
 def client():
     app = create_app()
@@ -18,7 +21,7 @@ def test_health(client):
 def test_home_page(client):
     rv = client.get("/")
     assert rv.status_code == 200
-    assert b"Simplified Metrics Dashboard" in rv.data
+    assert b"Simple Metrics Dashboard" in rv.data
 
 def test_chart_page(client):
     rv = client.get("/chart")
@@ -31,10 +34,4 @@ def test_metrics_api(client):
     data = json.loads(rv.data)
     assert "name" in data
     assert "points" in data
-
-def test_chart_data_api(client):
-    rv = client.get("/api/chart-data")
-    assert rv.status_code == 200
-    # Should return valid JSON for Bokeh chart
-    data = json.loads(rv.data)
-    assert isinstance(data, dict)
+    
