@@ -16,14 +16,14 @@ Each participant will:
 ### 1. Clone the Repository
 ```bash
 git clone <repository-url>
-cd flask_metrics_app
+cd quinos-git-demo
 ```
 
-### 2. Set Up Your Environment
+### 2. Set Up Your Environment (unless you've run `setup_user_env.sh`)
 ```bash
 # Create virtual environment
 python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
+source venv/bin/activate
 
 # Install dependencies
 pip install -r requirements.txt
@@ -36,7 +36,7 @@ python app.py
 # Visit http://127.0.0.1:5000
 ```
 
-### 3. Create Your Feature Branch
+### 3. Create Your Feature Branch (unless you've run `setup_user_env.sh`)
 ```bash
 # Create and switch to your feature branch
 git checkout -b feature/your-name-improvements
@@ -46,24 +46,24 @@ git checkout -b feature/your-name-improvements
 ## Training Tasks
 
 ### Task 1: Personalize the Dashboard (Beginner)
-**File to edit:** `templates/index.html`
+**File to edit:** `templates/task1_beginner_homepage_template.html`
 - Add your name to the dashboard title
 - Add a personal message or quote
 - Commit your changes with a descriptive message
 
 ```bash
-git add templates/index.html
+git add templates/task1_beginner_homepage_template.html
 git commit -m "Add personal touch to dashboard homepage"
 ```
 
 ### Task 2: Add a New Metric Endpoint (Intermediate)
-**File to edit:** `endpoints/metrics.py`
+**File to edit:** `task2_intermediate_metrics_code.py`
 - Add a new API endpoint `/api/metrics/summary` that returns basic stats
 - Include: count, average, min, max of the metrics data
 - Test your endpoint works
 
 ```bash
-git add endpoints/metrics.py
+git add task2_intermediate_metrics_code.py
 git commit -m "Add metrics summary endpoint with basic statistics"
 ```
 
