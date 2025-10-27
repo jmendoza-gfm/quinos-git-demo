@@ -74,7 +74,7 @@ cd flask_metrics_app
 git branch -r
 
 # Check a specific participant's commits
-git log origin/feature/participant-name-improvements --oneline
+git log origin/feature/participant-name-personal-endpoint --oneline
 ```
 
 ### Common Issues and Solutions
@@ -128,7 +128,7 @@ git log origin/feature/participant-name-improvements --oneline
 ## Files Modified During Workshop
 
 Participants will typically modify:
-- `templates/index.html` - Personal homepage customization
+- `templates/your_username.html` - Personal homepage customization
 - `endpoints/metrics.py` - New API endpoints
 - `endpoints/charts.py` - Chart styling
 - `generate_data.py` - Custom data patterns  

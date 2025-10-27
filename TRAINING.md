@@ -13,18 +13,18 @@ Each participant will:
 
 ## Getting Started
 
-### 1. Clone the Repository
+### 1. Clone the Repository (CLI)
 ```bash
 git clone <repository-url>
 cd quinos-git-demo
 ```
 
 ### 2. Set Up Your Environment (unless you've run `setup_user_env.sh`)
-- Use the automated script:
+- Use the automated script (CLI):
     ```bash
     ./setup_user_env.sh
     ```
-- Or manually set up:
+- Or manually set up (CLI):
     ```bash
     # Create virtual environment
     python -m venv venv
@@ -36,52 +36,133 @@ cd quinos-git-demo
     # Generate sample data
     python generate_data.py
 
+    # Copy practice files for training tasks
+    cp endpoints/task1.py endpoints/your_username.py
+    cp templates/task1.html templates/your_username.html
+
     # Test the app
     python app.py
     # Visit http://localhost:5000
     ```
 
-### 3. Create Your Feature Branch
+### 3. Create Your Feature Branch (CLI)
 ```bash
-# Create and switch to your feature branch
-git checkout -b feature/your-name-improvements
-# Example: git checkout -b feature/joaquin-mendoza-improvements
+# In the terminal, run the following to create and switch to your feature branch
+git checkout -b feature/your-username-personal-endpoint
+# Example: git checkout -b feature/joaquin-mendoza-personal-endpoint
 ```
 
 ## Training Tasks
 
 ### Task 0: Add a Personal Endpoint (Beginner)
-- Change filename for `endpoints/[your_first_name].py`
-- Update `endpoints/[your_first_name].py` with your first name
-    ```python
-    @bp.route('/your_first_name')
+1. Rename `endpoints/your_username.py` + `templates/your_username.html` (CLI or VS Code File Explorer):
+    - In VS Code File Explorer, rename the file directly by right-clicking and selecting "Rename"
 
-    # updated
-    @bp.route('/quino')
+    - Or via CLI:
+        ```bash
+        # Example commands to run in terminal (replace 'jmendoza' with your actual username):
+        mv endpoints/your_username.py endpoints/jmendoza.py
+        mv templates/your_username.html templates/jmendoza.html
+        ```
+
+2. Update code in `endpoints/<your_username>.py` (Python):
+    ```python
+    # In endpoints/<your_username>.py, update the route to your username
+
+    # TODO: Replace 'your_username' with your actual username (e.g. 'jmendoza')
+    bp = Blueprint('your_username', __name__)
+
+    # TODO: Replace 'your_username' with your actual username (e.g. '/jmendoza')
+    @bp.route('/your_username')
+    def index():
+        # TODO: Replace 'your_username' with your username (e.g. 'jmendoza.html')
+        return render_template('your_username.html')
     ```
-- Update `templates/base.html` with your first name
-    ```python
-    <a href="/your_first_name">[your_first_name]</a>
 
-    # updated
-    <a href="/quino">quino</a>
+    Updated example:
+
+    ```python
+    bp = Blueprint('jmendoza', __name__)
+
+    @bp.route('/jmendoza')
+    def index():
+        return render_template('jmendoza.html')
+    ```
+
+3. Update code in `templates/base.html` (Python):
+    ```html
+    # In base.html, find the navigation section and replace 'your_username' with your actual username
+
+    <!-- TODO: Replace 'your_username' with your actual username -->
+    <a href="/your_username">your_username</a>
+    ```
+
+    Updated example:
+    ```html
+    <a href="/jmendoza">jmendoza</a>
+    ```
+
+4. Test your changes by running the app and visiting your new endpoint (CLI):
+    ```bash
+    # In the terminal, run:
+    python app.py
+
+    # Visit http://localhost:5000/jmendoza (replace 'jmendoza' with your actual username)
+
+    # Stop the app by pressing Ctrl + C while your cursor is in the terminal
     ```
 
 ### Task 1: Personalize the Dashboard (Beginner)
-- Copy the template file and rename it using your name:
-    ```bash
-    cp templates/task1_beginner_homepage_template.html templates/<yourname>_homepage.html
+1. Update code in `templates/<your_username>.html` to add personal touches (Python):
+    ```html
+    <!-- In templates/<your_username>.html, add your name and a personal message -->
+    <h1>📊 [Your Username]'s Metrics Dashboard</h1>
+    <p>Welcome to the simplified Flask metrics application!</p>
 
-    # Example:
-    cp templates/task1_beginner_homepage_template.html templates/joaquin_mendoza_homepage.html
+    <!-- TODO: Add your personal message here -->
+    <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; margin: 20px 0;">
+        <h3>💭 Personal Message:</h3>
+        <p><em>"[Add your favorite quote or message about data/learning here]"</em></p>
+        <p>- [Your Username], Data Team Training Workshop</p>
+    </div>
     ```
-- Edit the copied file `templates/<yourname>_homepage.html` to add personal touches:
-    - Add your name to the dashboard title
-    - Add a personal message or quote
-- Commit your changes with a descriptive message
+
+    Updated example for `templates/jmendoza.html`:
+    ```html
+    <h1>📊 JMendoza's Metrics Dashboard</h1>
+    <p>Welcome to the simplified Flask metrics application!</p>
+
+    <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; margin: 20px 0;">
+        <h3>💭 Personal Message:</h3>
+        <p><em>"Git CLI >>> GitHub Desktop"</em></p>
+        <p>- JMendoza, DesSci Team Training Workshop</p>
+    </div>
+    ```
+
+2. Commit your changes with a descriptive message (CLI):
     ```bash
-    git add templates/<yourname>_homepage.html
-    git commit -m "Add personal touch to personal dashboard homepage"
+    # Stage all changes and commit
+    git add .
+
+    # Replace <your_username> with your actual username
+    git commit -m "Add personal touch to <your_username> dashboard homepage"
+    ```
+
+    Updated example:
+    ```bash
+    git add .
+    git commit -m "Add personal touch to jmendoza dashboard homepage"
+    ```
+
+3. Push your branch to the remote repository (CLI):  
+    ```bash
+    # Replace <your-username> with your actual username
+    git push origin feature/your-username-personal-endpoint
+    ```
+
+    Updated example:
+    ```bash
+    git push origin feature/jmendoza-personal-endpoint
     ```
 
 ### Task 2: Add a New Metric Endpoint (Intermediate)
@@ -147,7 +228,7 @@ git add .
 git commit -m "Your descriptive message"
 
 # Push your branch
-git push origin feature/your-name-improvements
+git push origin feature/your-name-personal-endpoint
 
 # Switch branches
 git checkout branch-name

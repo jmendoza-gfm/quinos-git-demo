@@ -127,7 +127,7 @@ git checkout -b feature/yourname-improvements
 git status                                    # See what changed
 git diff templates/index.html                # Review your changes
 git add templates/index.html                 # Stage the file
-git commit -m "Add personal touch to homepage"   # Commit
+git commit -m "Add personal touch to jmendoza homepage"   # Commit
 git push origin feature/yourname-improvements    # Push to remote
 ```
 

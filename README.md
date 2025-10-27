@@ -35,13 +35,12 @@ cd flask_metrics_app
 git config user.name "Your Full Name"
 git config user.email "your.email@gofundme.com"
 
-# 4) Create and switch to your feature branch
-git checkout -b feature/your-name-improvements
-# TODO: use email address username format
-# Example: git checkout -b feature/joaquin-mendoza-improvements
+# 4) Create and switch to your feature branch (replace your-username with your email prefix)
+git checkout -b feature/your-username-personal-endpoint
+# Example: git checkout -b feature/jmendoza-personal-endpoint
 
 # 5) Start coding and learning Git!
-# Follow instructions in TRAINING.md
+# Follow instructions in TRAINING.md starting from "## Training Tasks"
 ```
 
 ## Project Structure
@@ -69,7 +68,7 @@ git checkout -b feature/your-name-improvements
 - GET `/chart` - Interactive Bokeh charts
 - GET `/health` - Health check
 - GET `/api/metrics` - Raw metrics data (JSON)
-- GET `/your_first_name` - Personalized endpoint (to be created by you!)
+- GET `/your_username` - Personalized endpoint (to be created by you!)
 
 ## Testing
 ```python
