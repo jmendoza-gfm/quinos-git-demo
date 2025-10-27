@@ -37,6 +37,7 @@ git config user.email "your.email@gofundme.com"
 
 # 4) Create and switch to your feature branch
 git checkout -b feature/your-name-improvements
+# TODO: use email address username format
 # Example: git checkout -b feature/joaquin-mendoza-improvements
 
 # 5) Start coding and learning Git!
