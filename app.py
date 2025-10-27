@@ -1,16 +1,18 @@
 from flask import Flask, render_template, send_from_directory
-from endpoints import health, metrics, charts, task1
-import os
+import importlib
+from endpoints import __all__ as endpoint_modules  # ['metrics', 'charts', ...]
+
 
 def create_app():
     app = Flask(__name__, template_folder='templates', static_folder='static')
     
-    # Register blueprints
-    app.register_blueprint(health.bp)
-    app.register_blueprint(metrics.bp)
-    app.register_blueprint(charts.bp)
-    app.register_blueprint(task1.bp)
-    
+    # Register all blueprints
+    for name in endpoint_modules:
+        module = importlib.import_module(f'endpoints.{name}')
+        bp = getattr(module, 'bp', None)
+        if bp:
+            app.register_blueprint(bp)
+
     @app.route('/')
     def index():
         return render_template('index.html')

@@ -9,6 +9,12 @@ A hands-on Flask webapp designed for teaching Git fundamentals to data teams. Fe
 - Experience collaborative development scenarios
 - Build confidence with version control in data projects
 
+## Prerequisites
+- VS Code installed on computer
+- GitHub account + access to [this repo]()
+- Basic knowledge of Python + Markdown
+- Basic knowledge of the Command-line Interface (CLI)
+
 ## 🚀 Quick Start for Participants
 
 ### For Training Participants:

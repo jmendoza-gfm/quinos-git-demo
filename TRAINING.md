@@ -45,6 +45,21 @@ git checkout -b feature/your-name-improvements
 
 ## Training Tasks
 
+### Task 0: Add a Personal Endpoint (Beginner)
+- Change filename for `endpoints/[your_first_name].py`
+- Update `endpoints/[your_first_name].py` with your first name
+    ```python
+    @bp.route('/your_first_name')
+    # updated
+    @bp.route('/quino')
+    ```
+- Update `templates/base.html` with your first name
+    ```python
+    <a href="/your_first_name">[your_first_name]</a>
+    # updated
+    <a href="/quino">quino</a>
+    ```
+
 ### Task 1: Personalize the Dashboard (Beginner)
 **File to edit:** `templates/task1_beginner_homepage_template.html`
 - Add your name to the dashboard title
