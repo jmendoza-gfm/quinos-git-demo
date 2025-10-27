@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Interactive Charts</h1>
+<p>Real-time metrics visualization powered by Bokeh</p>
+<div id="chart-container">
+  <div id="bokeh-chart"></div>
+</div>
+
+<script src="https://cdn.bokeh.org/bokeh/release/bokeh-3.8.0.min.js"></script>
+<script>
+async function loadChart() {
+  try {
+    const response = await fetch('/api/chart-data');
+    const chartData = await response.json();
+    Bokeh.embed.embed_item(chartData, "bokeh-chart");
+  } catch (error) {
+    console.error('Error loading chart:', error);
+    document.getElementById('bokeh-chart').innerHTML = 
+      '<p style="color: red;">Error loading chart. Please try again.</p>';
+  }
+}
+
+// Load chart when page loads
+document.addEventListener('DOMContentLoaded', loadChart);
+</script>
+{% endblock %}
