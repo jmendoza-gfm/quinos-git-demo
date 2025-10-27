@@ -1,0 +1,43 @@
+<!-- Task 1: Personalize the Dashboard (Beginner Level) -->
+<!-- Replace "Your Name" with your actual name -->
+<!-- Add a personal message or favorite quote -->
+
+{% extends "base.html" %}
+{% block content %}
+<h1>📊 Quino's Metrics Dashboard</h1>
+<p>Welcome to the simplified Flask metrics application!</p>
+
+<!-- TODO: Add your personal message here -->
+<div style="background: #e3f2fd; padding: 15px; border-radius: 8px; margin: 20px 0;">
+  <h3>💭 Personal Message:</h3>
+  <p><em>"Git CLI >>> GitHub Desktop"</em></p>
+  <p>- Quino, Data Team Training Workshop</p>
+</div>
+
+<h2>Features:</h2>
+<ul>
+  <li>📊 <a href="/chart">Interactive Bokeh Charts</a></li>
+  <li>📈 Static CSV data source</li>
+  <li>🔗 Organized endpoints directory</li>
+  <li>✅ <a href="/health">Health monitoring</a></li>
+</ul>
+
+<h2>API Endpoints:</h2>
+<ul>
+  <li><code>GET /api/metrics</code> - Retrieve metric data</li>
+  <li><code>GET /api/chart-data</code> - Get chart visualization data</li>
+  <li><code>GET /health</code> - Health check</li>
+</ul>
+
+<!-- TODO: Customize this section with your own learning goals -->
+<div style="margin-top: 30px; padding: 15px; background: #f8f9fa; border-radius: 4px;">
+  <h3>🎯 My Learning Goals:</h3>
+  <ul>
+    <li>[ ] Master basic Git commands</li>
+    <li>[ ] Understand branching and merging</li>
+    <li>[ ] Practice collaborative workflows</li>
+    <li>[ ] [Add your own goal here]</li>
+  </ul>
+  <p>Visit <a href="/chart">/chart</a> to see the interactive Bokeh visualization of your metrics data.</p>
+</div>
+{% endblock %}
