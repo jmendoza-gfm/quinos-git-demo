@@ -1,7 +1,7 @@
 # Git Training Workshop - Flask Metrics App
 
 ## Overview
-Welcome to the Git training workshop! You'll be working with a Flask metrics dashboard to learn Git basics through hands-on practice.
+Welcome to the Git training workshop! You'll be working with a simple Flask web app to learn Git basics through hands-on practice.
 
 ## Workshop Structure
 Each participant will:
@@ -112,30 +112,30 @@ git checkout -b feature/your-username-personal-endpoint
     # Stop the app by pressing Ctrl + C while your cursor is in the terminal
     ```
 
-### Task 1: Personalize the Dashboard (Beginner)
+### Task 1: Personalize your Homepage (Beginner)
 1. Update code in `templates/<your_username>.html` to add personal touches (Python):
     ```html
     <!-- In templates/<your_username>.html, add your name and a personal message -->
-    <h1>📊 [Your Username]'s Metrics Dashboard</h1>
+    <h1>📊 [Your Username]'s Homepage</h1>
     <p>Welcome to the simplified Flask metrics application!</p>
 
     <!-- TODO: Add your personal message here -->
     <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; margin: 20px 0;">
         <h3>💭 Personal Message:</h3>
         <p><em>"[Add your favorite quote or message about data/learning here]"</em></p>
-        <p>- [Your Username], Data Team Training Workshop</p>
+        <p>- [Your Username], DesSci + AE Team Training Workshop</p>
     </div>
     ```
 
     Updated example for `templates/jmendoza.html`:
     ```html
-    <h1>📊 JMendoza's Metrics Dashboard</h1>
+    <h1>📊 JMendoza's Homepage</h1>
     <p>Welcome to the simplified Flask metrics application!</p>
 
     <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; margin: 20px 0;">
         <h3>💭 Personal Message:</h3>
         <p><em>"Git CLI >>> GitHub Desktop"</em></p>
-        <p>- JMendoza, DesSci Team Training Workshop</p>
+        <p>- JMendoza, DesSci + AE Team Training Workshop</p>
     </div>
     ```
 
@@ -145,13 +145,13 @@ git checkout -b feature/your-username-personal-endpoint
     git add .
 
     # Replace <your_username> with your actual username
-    git commit -m "Add personal touch to <your_username> dashboard homepage"
+    git commit -m "Add personal touch to <your_username> homepage"
     ```
 
     Updated example:
     ```bash
     git add .
-    git commit -m "Add personal touch to jmendoza dashboard homepage"
+    git commit -m "Add personal touch to jmendoza homepage"
     ```
 
 3. Push your branch to the remote repository (CLI):  

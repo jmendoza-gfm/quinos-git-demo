@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>Self-Guided Challenge</h1>
+    <!-- Instructions for the challenge (add your Slack profile picture to your homepage) -->
+    <p>Welcome to the Self-Guided Challenge!</p>
+
+    <h3>Objective</h3>
+
+    <p>Add your Slack profile picture to your personal homepage</p>
+
+    <h3>Steps to complete</h3>
+    <ol>
+        <li>Locate your <b>Slack profile picture URL</b></li>
+            <ul>
+                <li>Open Slack and go to your profile</li>
+                <li>Right-click on your profile picture and select "Copy Image URL"</li>
+            </ul>
+        <li>Open your <b>personal homepage</b> created from Task 0-1</li>
+        <li>Edit the HTML file for the homepage to include the Slack profile picture URL</li>
+            <ul>
+                <li>Comment out the <b>placeholder image line</b> (CTRL + /)</li>
+                <li>Uncomment the <b>image tag line</b> and replace the <code>[Your Image URL]</code> with your Slack profile picture URL</li>
+            </ul>
+        <li><b>Save your changes</b> and refresh the homepage to see your profile picture displayed!</li>
+        <li>Stage, commit, and <b>push your changes to GitHub</b></li>
+            <ul>
+                <li>See <code>GIT_CHEATSHEET.md</code> for help</li>
+            </ul>
+    </ol>
+
+    <h3>Example</h3>
+    <p>Here is an example of what the end result might look like:</p>
+    <div style="text-align: left; margin: 20px 0;">
+        <img src="/static/images/challenge_example.png" alt="Slack Profile Picture"
+             style="width: 90%; border: 2px solid #ccc; border-radius: 8px; padding: 10px;">
+    </div>
+    <p>Good luck, and have fun customizing your homepage!</p>
+{% endblock %}

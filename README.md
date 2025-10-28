@@ -1,6 +1,6 @@
 # Flask Metrics App - Git Training Repository
 
-A hands-on Flask webapp designed for teaching Git fundamentals to data teams. Features interactive Bokeh visualizations and CSV-based data storage for easy collaboration practice.
+A hands-on Flask web app designed for teaching Git fundamentals to DesSci + AE. Features interactive Bokeh visualizations and CSV-based data storage for easy collaboration practice.
 
 ## 🎯 Training Objectives
 - Learn essential Git CLI commands through practical application
@@ -21,21 +21,25 @@ A hands-on Flask webapp designed for teaching Git fundamentals to data teams. Fe
 ### For Training Participants:
 ```bash
 # Execute these commands in your terminal
-# Open the terminal with Ctrl + ` in VS Code
+# Open the terminal (Ctrl + `) or (View > Terminal) in VS Code
 # ======================================================
 
 # 1) Clone the repository
 git clone <repository-url>
 cd flask_metrics_app
 
-# 2) Run the setup script (handles environment + Git config)
+# 2) Run the setup script (handles environment + dependencies)
 ./setup_user_env.sh
 
-# 3) Set up your git config (for signing commits)
-git config user.name "Your Full Name"
-git config user.email "your.email@gofundme.com"
+# Important!! You should see the prefix (venv) in your terminal indicating the virtual environment is active
+# If not, activate it manually:
+source venv/bin/activate
 
-# 4) Create and switch to your feature branch (replace your-username with your email prefix)
+# 3) Set up your git config (for signing commits)
+git config user.name "YOUR FULL NAME"
+git config user.email "YOUR.EMAIL@gofundme.com"
+
+# 4) Create and switch to your feature branch (replace 'your-username' with your email prefix)
 git checkout -b feature/your-username-personal-endpoint
 # Example: git checkout -b feature/jmendoza-personal-endpoint
 

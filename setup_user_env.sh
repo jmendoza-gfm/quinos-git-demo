@@ -26,8 +26,8 @@ echo "📦 Installing Python dependencies..."
 pip install -r requirements.txt
 
 # Generate initial data
-echo "📊 Generating sample data..."
-python generate_data.py
+# echo "📊 Generating sample data..."
+# python generate_data.py
 
 # Copy practice files for training tasks
 echo "📝 Setting up practice files for training tasks..."
